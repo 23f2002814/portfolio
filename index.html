@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Your Name</h1>
+    <p>Data Science • Machine Learning • Analytics</p>
+    <p class="links">
+      <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
+      · <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">LinkedIn</a>
+      · <a href="./resume.pdf">Resume (PDF)</a>
+    </p>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Featured Projects</h2>
+      <ul class="cards">
+        <li>
+          <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_1">Project 1</a></h3>
+          <p>1–2 lines: problem → approach → result/metric.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_2">Project 2</a></h3>
+          <p>1–2 lines: what you built and why it matters.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p>Python · SQL · Pandas · scikit-learn · PyTorch · Airflow · Docker</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Email:
+        <!--email_off-->23f2002814@ds.study.iitm.ac.in<!--/email_off-->
+      </p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>© <span id="year"></span> Your Name</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
